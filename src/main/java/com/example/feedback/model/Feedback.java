@@ -4,13 +4,14 @@ package com.example.feedback.model;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import java.time.Instant;
+
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
 @Document(collection="feedback")
-public class FeedBack {
+public class Feedback {
 
-    @id
+    @Id
     private String id;
 
     @NotBlank(message="Name is required")
